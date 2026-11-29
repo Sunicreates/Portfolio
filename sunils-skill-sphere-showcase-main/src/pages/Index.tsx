@@ -103,11 +103,11 @@ const Index = () => {
               tech={["React", "JavaScript", "TailwindCSS", "MongoDB"]}
             />
             <ProjectCard
-              title="Fashion City"
-              description="A modern fashion blog application featuring elegant design, responsive layout, and engaging user experience."
-              link="https://fashionindeploy.vercel.app/"
+              title="Buddy"
+              description="A 3D avatar that interacts with users through prompts such as Hi, Good Night, Laugh, and Dance using expressive animations and emotes."
+              link="https://hello-wvyg.onrender.com/"
               image={undefined}
-              tech={["MERN Stack", "MongoDB", "Express", "Node.js"]}
+              tech={["HTML", "CSS", "JavaScript", "FBX", "WebGL"]}
             />
             <ProjectCard
               title="Redditor"
