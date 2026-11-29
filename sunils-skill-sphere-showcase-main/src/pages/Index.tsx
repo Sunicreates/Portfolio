@@ -112,7 +112,7 @@ const Index = () => {
             <ProjectCard
               title="Redditor"
               description="A application made for developers and redditors for web scraping "
-              link="https://www.linkedin.com/in/sunil-kumar-83a286317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              link="https://www.linkedin.com/posts/sunil-kumar-83a286317_redditor-ai-web-scrapper-for-your-desired-ugcPost-7342256949918334977-4w9c/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7342256985406431233&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAAFBO_S4BJYORpA01iXm0RjWtuxqdLZppn3Q"
               tech={["React", "Praw", "Tessaract", "Hugging Face"]}
             />
 
